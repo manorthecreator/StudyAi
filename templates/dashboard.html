@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="p-10">
+
+<h1 class="text-4xl font-bold mb-4">
+Welcome {{ request.user.username }}
+</h1>
+
+<p class="text-gray-400 mb-6">
+Your AI study dashboard is ready.
+</p>
+
+<a href="/uploads/" class="bg-green-600 px-4 py-2 rounded ml-2">
+    Upload Notes
+</a>
+
+<a href="/uploads/list/" class="bg-blue-600 px-4 py-2 rounded ml-2">
+    My Uploads
+</a>
+
+<a href="/users/logout/" class="bg-red-600 px-4 py-2 rounded">
+Logout
+</a>
+
+</div>
+
+{% endblock %}

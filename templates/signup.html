@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="min-h-screen flex justify-center items-center">
+
+<form method="POST" class="bg-gray-900 p-8 rounded-2xl w-96 space-y-4">
+{% csrf_token %}
+
+<h2 class="text-3xl font-bold">Sign Up</h2>
+
+{% if error %}
+<p class="text-red-500">{{ error }}</p>
+{% endif %}
+
+<input name="username" placeholder="Username" class="w-full p-3 rounded bg-gray-800">
+<input name="email" placeholder="Email" class="w-full p-3 rounded bg-gray-800">
+<input type="password" name="password" placeholder="Password" class="w-full p-3 rounded bg-gray-800">
+
+<button class="w-full bg-blue-600 p-3 rounded">Create Account</button>
+
+<a href="/users/login/" class="block text-center text-gray-400">Login</a>
+
+</form>
+
+</div>
+
+{% endblock %}
